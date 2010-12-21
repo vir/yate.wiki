@@ -1,6 +1,6 @@
 Welcome to my yate repository wiki!
 
-Official yate site is http://yate.null.ro/
+Official yate site is [[http://yate.null.ro/]]
 
 # Branches:
 ## upstream
@@ -11,9 +11,10 @@ It is updated from http://yate.null.ro/svn/yate every 20 minutes from 09 till 23
 This is unmodified yate with my debian packaging information appended.
 It is updated evey night at 02:19 (MSK).
 
-Logs can be found here: http://vir.otvt.ru/~yatedeb/
+Logs can be found here: [[http://vir.otvt.ru/~yatedeb/]]
 
 **NOTE:** Due to the absence of required debian packages, packaged version is somehow limited:
+
 * No wanpipe support
 * No tdmcard support
 * No iLBC nor AMR codecs
