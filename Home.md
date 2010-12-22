@@ -19,7 +19,7 @@ Logs can be found here: [[http://vir.otvt.ru/~yatedeb/]]
 * No tdmcard support
 * No iLBC nor AMR codecs
 
-Nightly builds for debian stable, testing and unstable is available on our debian repository.
+Nightly builds for debian stable, testing and unstable is available in our debian repository.
 Add the following to your /etc/apt/sources.list:
 
 ```sources.list
