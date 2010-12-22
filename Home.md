@@ -22,7 +22,7 @@ Logs can be found here: [[http://vir.otvt.ru/~yatedeb/]]
 Nightly builds for debian stable, testing and unstable is available on our debian repository.
 Add the following to your /etc/apt/sources.list:
 
-```sources.lst
+```sources.list
 deb http://debian.ctm.ru/debian/ stable main non-free
 deb-src http://debian.ctm.ru/debian/ stable main non-free
  ```
