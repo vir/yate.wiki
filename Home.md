@@ -1,7 +1,7 @@
 Welcome to my wiki!
 # YATE
 YATE stands for Yet Another Telephony Engine. Official yate site is [[http://yate.null.ro/]].
-I made several adaptations of this great project, most notably, i made debian packages for my local use.
+I made several adaptations of this great project, most notably, I made debian packages for my local use.
 
 # Me
 I am not a native english speaker, so there should be a bunch of mistakes. Please feel free to correct them (wiki!).
