@@ -3,13 +3,13 @@ Welcome to my wiki!
 YATE stands for Yet Another Telephony Engine. Official yate site is [[http://yate.null.ro/]].
 I made several adaptations of this great project, most notably, i made debian packages for my local use.
 
-# Repository
-This repository intended to provide **git** mirror of yate repository and to share my additions with community.
-
-**Please note**
-I am not a native english speaker, so there should be a bunch of mistakes. Please feel free to correct them.
+# Me
+I am not a native english speaker, so there should be a bunch of mistakes. Please feel free to correct them (wiki!).
 
 You can reach me via email of jabber _vir (a) ctm.ru_. Also, join #yate at FreeNode, my nick is _virrus_.
+
+# Repository
+This repository intended to provide **git** mirror of yate repository and to share my additions with community.
 
 # Branches:
 ## upstream
