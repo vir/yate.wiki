@@ -28,19 +28,15 @@ Also, _alsachan_ module moved from _modules/client_ into _modules_ and resides i
 
 Branch **deb** is automatically updated evey night at 02:19 (MSK). Logs can be found here: [[http://debian.ctm.ru/~yatedeb/]]
 
-Nightly builds for debian stable, testing and unstable is available in our debian repository.
-Add the following to your /etc/apt/sources.list:
-
-```sources.list
-deb http://debian.ctm.ru/debian/ stable main non-free
-deb-src http://debian.ctm.ru/debian/ stable main non-free
-```
-
-To import repository public key:
-```sh
-wget -O - http://debian.ctm.ru/debian/repository_key.asc | sudo apt-key add -
-```
+Nightly builds for debian stable, testing and unstable is available in [[Our Debian Repository]].
 
 ## master
 This is my own working branch.
+
+Most notably differences from original code:
+* Added debian packaging info.
+* Applied [http://yate.null.ro/mantis/view.php?id=143](patch #143) - this is a live saver if you use OpenVox E1 card.
+* Added g726 codec, stolen from rather old asterisk sources (actually, they borrowed it somwhere too). I think, it is permitted by GPL, as far as i point where code is from. May be i am wrong - please let me know. It is planned to it extract as a separate module.
+* Added E1 inbound overlap-dialing (overlap sending) support. Overlap dialing is vital for me.
+* Updated Yate.pm perl module to support tcp-connected external modules.
 
