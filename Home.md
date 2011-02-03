@@ -28,7 +28,7 @@ Also, _alsachan_ module moved from _modules/client_ into _modules_ and resides i
 
 Branch **deb** is automatically updated evey night at 02:19 (MSK). Logs can be found here: [[http://debian.ctm.ru/~yatedeb/]]
 
-Nightly builds for debian stable, testing and unstable is available in [[Our Debian Repository]].
+Nightly builds for debian stable, testing and unstable is available in [[Our Debian Repository|DebianRepository]].
 
 ## master
 This is my own working branch.
