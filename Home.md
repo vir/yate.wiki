@@ -40,4 +40,5 @@ Most notably differences from original code:
 * Added g726 codec, stolen from rather old asterisk sources (actually, they borrowed it somwhere too). I think, it is permitted by GPL, as far as i point where code is from. May be i am wrong - please let me know. It is planned to it extract as a separate module.
 * Added E1 inbound overlap-dialing (overlap sending) support. Overlap dialing is vital for me.
 * Updated Yate.pm perl module to support tcp-connected external modules.
+* Added SIP digest auth. qop (quality of protection) (client only) support.
 
