@@ -24,7 +24,7 @@ This is (almost) unmodified yate with my debian packaging information appended.
 * No tdmcard support
 * No iLBC nor AMR codecs
 
-Also, _alsachan_ module moved from _modules/client_ into _modules_ and resides in libyate package, not in yate-qt4 (as someone might expect). It is sometimes very handy to have it on server too.
+Also, _alsachan_ and _jabberclient_ modules are moved from _modules/client_ into _modules_ and resides in libyate package, not in yate-qt4 (as someone might expect). It is sometimes very handy to have these on server too.
 
 Branch **deb** is automatically updated evey night at 02:19 (MSK). Logs can be found here: [[http://debian.ctm.ru/~yatedeb/]]
 
@@ -37,7 +37,7 @@ Most notably differences from original code:
 
 * Added debian packaging info.
 * Applied [[patch #143|http://yate.null.ro/mantis/view.php?id=143]] - this is a live saver if you use OpenVox E1 card.
-* Added g726 codec, stolen from rather old asterisk sources (actually, they borrowed it somwhere too). I think, it is permitted by GPL, as far as i point where code is from. May be i am wrong - please let me know. It is planned to it extract as a separate module.
+* Added g726 codec, stolen from rather old asterisk sources (actually, they borrowed it somwhere too). I think, it is permitted by GPL, as far as i point where code is from. May be i am wrong - please let me know. It is planned to extract it as a separate module.
 * Added E1 inbound overlap-dialing (overlap sending) support. Overlap dialing is vital for me.
 * Updated Yate.pm perl module to support tcp-connected external modules.
 * Added SIP digest auth. qop (quality of protection) (client only) support.
