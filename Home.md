@@ -42,3 +42,4 @@ Most notably differences from original code:
 * Updated Yate.pm perl module to support tcp-connected external modules.
 * Added SIP digest auth. qop (quality of protection) (client only) support.
 
+Отправка SMS через подключение к multifon [[здесь|multifon_sms]]
