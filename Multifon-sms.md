@@ -37,6 +37,7 @@
     }
     
     my $y = new Yate(Debug=>0);
+    # the following 'connect' method requires modified Yate.pm (https://github.com/vir/yate/blob/master/share/scripts/Yate.pm)
     $y->connect("192.168.a.bb:ppppp");
     send_sms($y, '7921xxxxxxx', '7921yyyyyyy');
    
