@@ -1,22 +1,22 @@
-Welcome to my wiki!
 # YATE
 YATE stands for Yet Another Telephony Engine. Official yate site is [[http://yate.null.ro/]].
 I made several adaptations of this great project, most notably, I made debian packages for my local use.
 
-# Me
+## About myself
 I am not a native english speaker, so there should be a bunch of mistakes. Please feel free to correct them (wiki!).
 
 You can reach me via email of jabber _vir (a) ctm.ru_. Also, join #yate at FreeNode, my nick is _virrus_.
 
-# Repository
+## GIT Repository
 This repository intended to provide **git** mirror of yate repository and to share my additions with community.
 
-# Branches:
-## upstream
+Available branches:
+
+### upstream
 This is a mirror of YATE SVN trunk.
 It is updated from http://yate.null.ro/svn/yate every 20 minutes from 09 till 23 hours, 01:11, 03:11 and 06:11 (MSK).
 
-## deb
+### deb
 This is (almost) unmodified yate with my debian packaging information appended.
 **NOTE:** Due to the absence of required debian packages, packaged version is somehow limited:
 
@@ -30,7 +30,7 @@ Branch **deb** is automatically updated evey night at 02:19 (MSK). Logs can be f
 
 Nightly builds for debian stable, testing and unstable is available in [[Our Debian Repository|DebianRepository]].
 
-## master
+### master
 This is my own working branch.
 
 Most notably differences from original code:
@@ -40,6 +40,6 @@ Most notably differences from original code:
 * Added g726 codec, stolen from rather old asterisk sources (actually, they borrowed it somwhere too). I think, it is permitted by GPL, as far as i point where code is from. May be i am wrong - please let me know. It is planned to extract it as a separate module.
 * Added E1 inbound overlap-dialing (overlap sending) support. Overlap dialing is vital for me.
 * Updated Yate.pm perl module to support tcp-connected external modules.
-* Added SIP digest auth. qop (quality of protection) (client only) support.
 
-Отправка SMS через подключение к multifon [[здесь|multifon_sms]]
+--------------
+Yate configurtion, required to connect to the Multifon (http://www.multifon.ru/) and external module to send SMS can be found [[here|multifon_sms]]
