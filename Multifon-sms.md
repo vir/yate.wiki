@@ -1,4 +1,3 @@
-
 ## Perl external module
 
     #!/usr/bin/perl -w
@@ -69,7 +68,7 @@
     ^694\(.*\)$=sip/\1@multifon.ru ; line = multifon; rtp_forward=no; formats=alaw,mulaw; format=alaw; caller=7921xxxxxxx; domain=multifon.ru
     ; ...
 
-## ysipchan.conf
+### ysipchan.conf
 
     [general]
     generate=enable
