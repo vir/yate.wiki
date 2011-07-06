@@ -42,4 +42,4 @@ Most notably differences from original code:
 * Updated Yate.pm perl module to support tcp-connected external modules.
 
 --------------
-Yate configurtion, required to connect to the Multifon (http://www.multifon.ru/) and external module to send SMS can be found [[here|multifon_sms]]
+Yate configurtion, required to connect to the Multifon (http://www.multifon.ru/) and external module to send SMS can be found [[here|Multifon-sms]]
