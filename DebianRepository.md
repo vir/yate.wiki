@@ -11,7 +11,7 @@ deb-src http://debian.ctm.ru/nightly/ stable main non-free
 #deb-src http://debian.ctm.ru/nightly/ unstable main non-free
 ```
 
-Or if you are brave anough to test my additions, use theese lines instead:
+Or if you are brave enough to test my additions, use theese lines instead:
 ```sources.list
 deb http://debian.ctm.ru/vir/ stable main non-free
 deb-src http://debian.ctm.ru/vir/ stable main non-free
