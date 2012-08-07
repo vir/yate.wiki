@@ -2,11 +2,6 @@
 YATE stands for Yet Another Telephony Engine. Official yate site is [[http://yate.null.ro/]].
 I made several adaptations of this great project, most notably, I made debian packages for my local use.
 
-## About myself
-I am not a native english speaker, so there should be a bunch of mistakes. Please feel free to correct them (wiki!).
-
-You can reach me via email of jabber _vir (a) ctm.ru_. Also, join #yate at FreeNode, my nick is _virrus_.
-
 ## GIT Repository
 This repository intended to provide **git** mirror of yate repository and to share my additions with community.
 
@@ -43,3 +38,9 @@ Most notably differences from original code:
 
 --------------
 Yate configurtion, required to connect to the Multifon (http://www.multifon.ru/) and external module to send SMS can be found [[here|Multifon-sms]]
+
+## About myself
+I am not a native english speaker, so there should be a bunch of mistakes. Please feel free to correct them (wiki!).
+
+You can reach me via email of jabber _vir (a) ctm.ru_. Also, join #yate at FreeNode, my nick is _virrus_.
+
