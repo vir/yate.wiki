@@ -36,11 +36,13 @@ Most notably differences from original code:
 * Added E1 inbound overlap-dialing (overlap sending) support. Overlap dialing is vital for me.
 * Updated Yate.pm perl module to support tcp-connected external modules.
 
+__Important:__ If you are using this branch and have some issues, please make sure that cause is not in my changes before bothering original authors. Feel free to contact me (see contact info at the bottom of this page).
+
 --------------
 Yate configurtion, required to connect to the Multifon (http://www.multifon.ru/) and external module to send SMS can be found [[here|Multifon-sms]]
 
 ## About myself
-I am not a native english speaker, so there should be a bunch of mistakes. Please feel free to correct them (wiki!).
+I am not a native english speaker, so there should be a bunch of mistakes. Please feel free to point me or you can correct them if you are familiar with wiki.
 
-You can reach me via email of jabber _vir (a) ctm.ru_. Also, join #yate at FreeNode, my nick is _virrus_.
+You can reach me via email or jabber _vir (a) ctm.ru_. Also, join #yate at FreeNode, my nick is _virrus_.
 
