@@ -35,6 +35,27 @@ Most notably differences from original code:
 * Added g726 codec, stolen from rather old asterisk sources (actually, they borrowed it somwhere too). I think, it is permitted by GPL, as far as i point where code is from. May be i am wrong - please let me know. It is planned to extract it as a separate module.
 * Added E1 inbound overlap-dialing (overlap sending) support. Overlap dialing is vital for me.
 * Updated Yate.pm perl module to support tcp-connected external modules.
+* Several database and postgres-related improvements:
+   * Jabber client caps update can be stored to database
+     [[view|commit/a7695654124b70a11e395719290a8ef5066d20cf]]
+     [[patch|commit/a7695654124b70a11e395719290a8ef5066d20cf.patch]]
+   * Support for routing query (`register` module) to return arbitrary number of message parameters
+     (at cost of missing fallback routing) as key-value pairs
+     [[view|commit/988c55b7c9e19815956f73a9ad3c641f7ae96879]]
+     [[patch|commit/988c55b7c9e19815956f73a9ad3c641f7ae96879.patch]]
+   * Added `${$hstore}` query substitution parameter support. It is
+     replaced with all message parameters, serialized as postgres's
+     [[hstore|http://www.postgresql.org/docs/9.2/interactive/hstore.html]]
+     external representation.
+     [[view|commit/0fa7f90f87e76ff67ea7fb83433a18ae489f687e]]
+     [[patch|commit/0fa7f90f87e76ff67ea7fb83433a18ae489f687e.patch]]
+   * Added support for Postgres's
+     [[asynchronous notifications|http://www.postgresql.org/docs/9.2/interactive/sql-notify.html]]
+     When notification is received, database module enqueues `database.notify`
+     message with notification details.
+     [[view|commit/802470f29a6fcdbc42e4f2e3139e111e8db4b8f6]]
+     [[patch|commit/802470f29a6fcdbc42e4f2e3139e111e8db4b8f6.patch]]
+
 
 __Important:__ If you are using this branch and have some issues, please make sure that cause is not in my changes before bothering original authors. Feel free to contact me (see contact info at the bottom of this page).
 
@@ -42,7 +63,7 @@ __Important:__ If you are using this branch and have some issues, please make su
 Yate configurtion, required to connect to the Multifon (http://www.multifon.ru/) and external module to send SMS can be found [[here|Multifon-sms]]
 
 ## About myself
-I am not a native english speaker, so there should be a bunch of mistakes. Please feel free to point me or you can correct them if you are familiar with wiki.
+I am not a native english speaker, so there should be a bunch of mistakes.
 
 You can reach me via email or jabber _vir (a) ctm.ru_. Also, join #yate at FreeNode, my nick is _virrus_.
 
