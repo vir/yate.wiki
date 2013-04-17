@@ -37,24 +37,26 @@ Most notably differences from original code:
 * Updated Yate.pm perl module to support tcp-connected external modules.
 * Several database and postgres-related improvements:
    * Jabber client caps update can be stored to database
-     [[view|commit/a7695654124b70a11e395719290a8ef5066d20cf]]
-     [[patch|commit/a7695654124b70a11e395719290a8ef5066d20cf.patch]]
-   * Support for routing query (`register` module) to return arbitrary number of message parameters
-     (at cost of missing fallback routing) as key-value pairs
-     [[view|commit/988c55b7c9e19815956f73a9ad3c641f7ae96879]]
-     [[patch|commit/988c55b7c9e19815956f73a9ad3c641f7ae96879.patch]]
+     [view](../commit/a7695654124b70a11e395719290a8ef5066d20cf)
+     [patch](../commit/a7695654124b70a11e395719290a8ef5066d20cf.patch)
+   * Support for routing query (`register` module) to return arbitrary
+     number of message parameters(at cost of missing fallback routing)
+     as key-value pairs. This allows, for example, building "new-style" routes
+     for [callfork module](http://yate.null.ro/pmwiki/index.php?n=Main.Callfork)
+     [view](../commit/988c55b7c9e19815956f73a9ad3c641f7ae96879)
+     [patch](../commit/988c55b7c9e19815956f73a9ad3c641f7ae96879.patch)
    * Added `${$hstore}` query substitution parameter support. It is
      replaced with all message parameters, serialized as postgres's
-     [[hstore|http://www.postgresql.org/docs/9.2/interactive/hstore.html]]
+     [hstore](http://www.postgresql.org/docs/9.2/interactive/hstore.html)
      external representation.
-     [[view|commit/0fa7f90f87e76ff67ea7fb83433a18ae489f687e]]
-     [[patch|commit/0fa7f90f87e76ff67ea7fb83433a18ae489f687e.patch]]
+     [view](../commit/0fa7f90f87e76ff67ea7fb83433a18ae489f687e)
+     [patch](../commit/0fa7f90f87e76ff67ea7fb83433a18ae489f687e.patch)
    * Added support for Postgres's
-     [[asynchronous notifications|http://www.postgresql.org/docs/9.2/interactive/sql-notify.html]]
+     [asynchronous notifications](http://www.postgresql.org/docs/9.2/interactive/sql-notify.html)
      When notification is received, database module enqueues `database.notify`
      message with notification details.
-     [[view|commit/802470f29a6fcdbc42e4f2e3139e111e8db4b8f6]]
-     [[patch|commit/802470f29a6fcdbc42e4f2e3139e111e8db4b8f6.patch]]
+     [view](../commit/802470f29a6fcdbc42e4f2e3139e111e8db4b8f6)
+     [patch](../commit/802470f29a6fcdbc42e4f2e3139e111e8db4b8f6.patch)
 
 
 __Important:__ If you are using this branch and have some issues, please make sure that cause is not in my changes before bothering original authors. Feel free to contact me (see contact info at the bottom of this page).
