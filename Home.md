@@ -39,9 +39,10 @@ Most notably differences from original code:
    * Jabber client caps update can be stored to database
      [view](../commit/a7695654124b70a11e395719290a8ef5066d20cf)
      [patch](../commit/a7695654124b70a11e395719290a8ef5066d20cf.patch)
-   * Support for routing query (`register` module) to return arbitrary
-     number of message parameters(at cost of missing fallback routing)
-     as key-value pairs. This allows, for example, building "new-style" routes
+   * Support for routing query
+     ([register module](http://yate.null.ro/pmwiki/index.php?n=Main.Register))
+     to return arbitrary number of message parameters (at cost of missing fallback routing)
+     as key-value pairs. This allows, for example, building "new-style" parameters
      for [callfork module](http://yate.null.ro/pmwiki/index.php?n=Main.Callfork)
      [view](../commit/988c55b7c9e19815956f73a9ad3c641f7ae96879)
      [patch](../commit/988c55b7c9e19815956f73a9ad3c641f7ae96879.patch)
