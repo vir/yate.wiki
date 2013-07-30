@@ -58,7 +58,9 @@ Most notably differences from original code:
      message with notification details.
      [view](../commit/802470f29a6fcdbc42e4f2e3139e111e8db4b8f6)
      [patch](../commit/802470f29a6fcdbc42e4f2e3139e111e8db4b8f6.patch)
-
+   * Negation of message sniffer filter regexp matching
+     [view](../commit/6ade575bfcb0ff336366ac706af921c70fbf544e)
+     [patch](../commit/6ade575bfcb0ff336366ac706af921c70fbf544e.patch)
 
 __Important:__ If you are using this branch and have some issues, please make sure that cause is not in my changes before bothering original authors. Feel free to contact me (see contact info at the bottom of this page).
 
