@@ -32,7 +32,6 @@ Most notably differences from original code:
 
 * Added debian packaging info.
 * Applied [[patch #143|http://yate.null.ro/mantis/view.php?id=143]] - this is a live saver if you use OpenVox E1 card.
-* Added g726 codec, stolen from rather old asterisk sources (actually, they borrowed it somwhere too). I think, it is permitted by GPL, as far as i point where code is from. May be i am wrong - please let me know. It is planned to extract it as a separate module.
 * Added E1 inbound overlap-dialing (overlap sending) support. Overlap dialing is vital for me.
 * Updated Yate.pm perl module to support tcp-connected external modules.
 * Several database and postgres-related improvements:
