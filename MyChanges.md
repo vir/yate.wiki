@@ -20,6 +20,7 @@ Most notably differences from original code:
      for [callfork module](http://yate.null.ro/pmwiki/index.php?n=Main.Callfork).
      [view](/vir/yate/commit/988c55b7c9e19815956f73a9ad3c641f7ae96879)
      [patch](/vir/yate/commit/988c55b7c9e19815956f73a9ad3c641f7ae96879.patch)
+     [usage example](TransposeDbUsageExample)
    * Added `${$hstore}` query substitution parameter support. It is
      replaced with all message parameters, serialized as postgres's
      [hstore](http://www.postgresql.org/docs/9.2/interactive/hstore.html)
