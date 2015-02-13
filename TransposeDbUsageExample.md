@@ -10,30 +10,30 @@ priority=90
 namevaluepairs=yes
 ```
 
-
+Routing function example (requires HSTORE postgresql extension):
 ```
-    CREATE OR REPLACE FUNCTION forking_route(called_arg TEXT) RETURNS TABLE(key TEXT, value TEXT) AS $$
-    DECLARE
-        res HSTORE;
-        cntr INTEGER;
-    BEGIN
+CREATE OR REPLACE FUNCTION forking_route(called_arg TEXT) RETURNS TABLE(key TEXT, value TEXT) AS $$
+DECLARE
+    res HSTORE;
+    cntr INTEGER;
+BEGIN
 
-        .......
+    .......
 
-        res := 'location => fork';
-        cntr := 0;
+    res := 'location => fork';
+    cntr := 0;
 
-        FOR t IN SELECT * FROM .......... LOOP
-            cntr := cntr + 1;
-            res := res || hstore('callto.' || cntr, t.location);
-            FOR kvp IN SELECT * FROM EACH(t.route_params) LOOP
-                res := res || hstore('callto.' || cntr || '.' || kvp.key, kvp.value);
-            END LOOP;
+    FOR t IN SELECT * FROM .......... LOOP
+        cntr := cntr + 1;
+        res := res || hstore('callto.' || cntr, t.location);
+        FOR kvp IN SELECT * FROM EACH(t.route_params) LOOP
+            res := res || hstore('callto.' || cntr || '.' || kvp.key, kvp.value);
         END LOOP;
+    END LOOP;
 
-        ...
+    ...
 
-        RETURN QUERY SELECT * FROM each(res);
-    END;
-    $$ LANGUAGE PlPgSQL;
+    RETURN QUERY SELECT * FROM each(res);
+END;
+$$ LANGUAGE PlPgSQL;
 ```
