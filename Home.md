@@ -33,6 +33,9 @@ __Important:__ If you are using this branch and have some issues, please make su
 --------------
 Yate configurtion, required to connect to the Multifon (http://www.multifon.ru/) and external module to send SMS can be found [[here|Multifon-sms]]
 
+--------------
+My attempts to add WebRTC support is also available. Read [[here|WebRTC]].
+
 ## About myself
 I am not a native english speaker, so there should be a bunch of mistakes.
 
