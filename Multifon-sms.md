@@ -51,7 +51,7 @@
     username=7921xxxxxxx
     authname=7921xxxxxxx
     password=PASSWORDPASSWORD
-    domain=multifon.ru$
+    domain=multifon.ru
     registrar=multifon.ru
     outbound=sbc.multifon.ru
     formats=alaw,mulaw
